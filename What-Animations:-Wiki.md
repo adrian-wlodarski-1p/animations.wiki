@@ -1,1 +1,1 @@
-Witaj na wiki poświęconej serii animacji What i spinoffów!
+Welcome to the wiki of the What animations and their spinoffs!
